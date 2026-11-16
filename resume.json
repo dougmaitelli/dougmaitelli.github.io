@@ -120,7 +120,7 @@
       "description": "Created an open-source, self-hosted platform for discovering, monitoring, and managing Docker containers and network services across multiple hosts.",
       "highlights": [
         "Built semantic-version-aware container image monitoring that identifies available upgrades and retrieves the corresponding GitHub release notes",
-        "Attracted 169 GitHub stars and 10 forks while establishing project documentation, automated releases, testing, and security guidance"
+        "Earned 200+ GitHub stars for an open-source tool for self-hosted infrastructure management"
       ]
     },
     {
@@ -133,6 +133,15 @@
       ]
     },
     {
+      "name": "Campfire",
+      "url": "https://github.com/dougmaitelli/Campfire",
+      "description": "Built an open-source game server management platform in Go with Docker agents for managing servers across multiple Linux hosts.",
+      "highlights": [
+        "Implemented cross-host server transfers with durable jobs, progress tracking, retries, and cancellation, alongside live consoles and scheduled backups",
+        "Designed role-based access controls combining platform roles, server ownership, and memberships, with optional OpenID Connect and scoped API tokens"
+      ]
+    },
+    {
       "name": "App Feevale",
       "url": "https://www.feevale.br/servicos/web/aplicativo",
       "description": "Developed native mobile application for Universidade Feevale, enabling students, faculty, and staff to access campus services, course materials, and real-time notifications on mobile devices.",
@@ -141,34 +150,6 @@
         "Achieved 15,000+ active users within first year",
         "Supported the application for 3+ years after launch; it continues to serve the university community today, 15+ years after its 2011 release",
         "Implemented offline-first architecture ensuring reliable access to critical campus services when connectivity is limited"
-      ]
-    },
-    {
-      "name": "Flimbo",
-      "description": "Launched comprehensive vector graphics design platform with social media integration, enabling users to create and share marketing content with enhanced engagement capabilities.",
-      "highlights": [
-        "Won First Prize at UFRGS Entrepreneurship Marathon, validating product-market fit and business model",
-        "Built community of 5,000+ active users within first months of launch",
-        "Featured in Brazilian tech media and startup showcases as an innovative design and marketing tool"
-      ]
-    },
-    {
-      "name": "SAP Arrival Guide",
-      "description": "Led development of a mobile application helping new SAP employees and visitors navigate their first days at SAP offices worldwide, providing onboarding guidance, office information, and orientation resources.",
-      "highlights": [
-        "Led development of the mobile application while mentoring junior developers",
-        "Collaborated with cross-functional teams to deliver a high-quality product",
-        "Enabled smoother onboarding experience for guests arriving at SAP locations"
-      ]
-    },
-    {
-      "name": "SAP SmartOffice",
-      "description": "Co-created an environmental feedback platform where employees could provide input on office climate and lighting systems to help balance temperatures and lighting in rooms and office areas.",
-      "highlights": [
-        "Awarded First Prize at SAP InnoWeek, recognized for technical excellence and business impact",
-        "Deployed across multiple industries",
-        "Integrated with SAP HANA for real-time data processing and analytics",
-        "Established new standard for enterprise mobility within SAP ecosystem"
       ]
     }
   ],
