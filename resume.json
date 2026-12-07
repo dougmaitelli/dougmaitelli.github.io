@@ -14,6 +14,10 @@
     },
     "profiles": [
       {
+        "username": "Portfolio",
+        "url": "/portfolio/"
+      },
+      {
         "network": "github",
         "username": "dougmaitelli",
         "url": "https://github.com/dougmaitelli"

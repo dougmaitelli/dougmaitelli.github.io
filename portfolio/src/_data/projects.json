@@ -1,0 +1,62 @@
+{
+  "featured": [
+    {
+      "id": "dockdash",
+      "imageSize": { "width": 1400, "height": 900 },
+      "name": "DockDash",
+      "category": "Container operations",
+      "url": "https://github.com/dougmaitelli/DockDash",
+      "alt": "DockDash dashboard canvas",
+      "description": "See when a pinned Docker image has an update and read what changed before upgrading."
+    },
+    {
+      "id": "certvault",
+      "imageSize": { "width": 1400, "height": 900 },
+      "name": "CertVault",
+      "category": "Certificate management",
+      "url": "https://github.com/dougmaitelli/CertVault",
+      "alt": "CertVault’s grid of managed certificates",
+      "description": "Automate TLS certificate renewal and give each client scoped access to the certificates it needs."
+    },
+    {
+      "id": "campfire",
+      "imageSize": { "width": 1400, "height": 900 },
+      "name": "Campfire",
+      "category": "Game hosting",
+      "url": "https://github.com/dougmaitelli/Campfire",
+      "alt": "Campfire overview showing resource allocations and server status",
+      "description": "Manage game servers across hosts and give friends access to their servers without handing over the host."
+    },
+    {
+      "id": "lum",
+      "imageSize": { "width": 1100, "height": 660 },
+      "name": "Lum",
+      "category": "Local inference",
+      "url": "https://github.com/dougmaitelli/lum",
+      "alt": "Lum’s local model library",
+      "description": "Download, run, and serve local AI models that share one GPU."
+    }
+  ],
+  "alsoBuilt": [
+    {
+      "name": "PVE State",
+      "url": "https://github.com/dougmaitelli/PVEState",
+      "description": "Preview and apply changes to the Proxmox VE settings you choose to manage."
+    },
+    {
+      "name": "OpScope",
+      "url": "https://github.com/dougmaitelli/OpScope",
+      "description": "See failing workflows, pull requests, and open issues across repositories in one dashboard."
+    },
+    {
+      "name": "cs",
+      "url": "https://github.com/dougmaitelli/cs",
+      "description": "Find, edit, and run saved shell commands from the terminal."
+    },
+    {
+      "name": "gitcg",
+      "url": "https://dougmaitelli.github.io/gitcg/",
+      "description": "Turn your GitHub stats into a trading card."
+    }
+  ]
+}

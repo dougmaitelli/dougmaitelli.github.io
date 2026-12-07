@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selected projects · Douglas Maitelli</title>
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <script src="assets/tour.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Profile links">
+    <strong>Douglas Maitelli</strong>
+    <a href="../">Résumé</a>
+    <a href="https://github.com/dougmaitelli">GitHub ↗</a>
+  </nav>
+  <main>
+    <header>
+      <div>
+        <p class="label">Personal projects</p>
+        <h1>Infrastructure<br>in <em>your hands.</em></h1>
+        <p>I build tools for people who run their own services, from game servers to local AI.</p>
+        <a class="start" href="#{{ projects.featured[0].id }}">↓ &nbsp; Explore projects</a>
+      </div>
+      {% include 'signature.njk' %}
+    </header>
+    <section aria-labelledby="featured">
+      <h2 id="featured">Featured projects</h2>
+      <nav class="chapters" aria-label="Project chapters">
+        {% for project in projects.featured %}
+        <a href="#{{ project.id }}">{{ '0' if loop.index < 10 }}{{ loop.index }} <span>{{ project.name }}</span></a>
+        {% endfor %}
+      </nav>
+      <div class="tour">
+        {% for project in projects.featured %}
+        <article id="{{ project.id }}">
+          <a class="preview" href="{{ project.url }}" aria-label="View {{ project.name }} on GitHub">
+            <img src="screenshots/{{ project.id }}.png" alt="{{ project.alt }}"
+                 width="{{ project.imageSize.width }}" height="{{ project.imageSize.height }}"
+                 {% if loop.index > 2 %}loading="lazy"{% endif %}>
+          </a>
+          <small>{{ '0' if loop.index < 10 }}{{ loop.index }} / {{ project.category }}</small>
+          <h3><a href="{{ project.url }}">{{ project.name }}</a></h3>
+          <p>{{ project.description }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    <section aria-labelledby="also">
+      <h2 id="also">Also built</h2>
+      <ul>
+        {% for project in projects.alsoBuilt %}
+        <li><a href="{{ project.url }}">{{ project.name }}</a> — {{ project.description }}{% if project.link %} <a href="{{ project.link.url }}">{{ project.link.text }}</a>.{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<div class="plate" aria-hidden="true">
+  <svg viewBox="0 0 360 160" fill="none" font-family="ui-monospace, monospace">
+    <rect x="2" y="8" width="356" height="144" rx="9" fill="#101b25" stroke="#324250"/>
+    <path d="M2 43H358" stroke="#324250"/>
+    <text x="18" y="31" fill="#a8b6c5" font-size="12">~/dougmaitelli <tspan fill="#8cf4d1">$</tspan> git log --graph</text>
+
+    <!-- Main never bends. Each pair leaves and rejoins at the same commits. -->
+    <g stroke="#629d90" stroke-width="2">
+      <path d="M15 96H32 M84 96H102 M142 96H160 M197 96H214 M254 96H277"/>
+      <path d="M32 96H84 M102 96H142 M160 96H197 M214 96H254"
+            opacity=".55" stroke-dasharray="1 5" stroke-linecap="round"/>
+    </g>
+    <g stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- D: a tall, flat-backed fork; both lanes curve into the merge. -->
+      <g class="letter-d">
+        <path class="branch-trace" pathLength="1" stroke="#8cf4d1" d="M32 96V66Q32 63 35 63H51C72 63 84 76 84 96"/>
+        <path class="branch-trace" pathLength="1" stroke="#92bcff" d="M32 96V117Q32 120 35 120H51C72 120 84 111 84 96"/>
+      </g>
+      <!-- o: two equal branches around main. -->
+      <g class="letter-o">
+        <path class="branch-trace" pathLength="1" stroke="#8cf4d1" d="M102 96C102 71 142 71 142 96"/>
+        <path class="branch-trace" pathLength="1" stroke="#92bcff" d="M102 96C102 121 142 121 142 96"/>
+      </g>
+      <!-- u: keep the upper lanes open; the lower lane joins the uprights. -->
+      <g class="letter-u">
+        <path class="branch-trace" pathLength="1" stroke="#8cf4d1" d="M160 96V80"/>
+        <path class="branch-trace" pathLength="1" stroke="#92bcff" d="M160 96V100C160 121 197 121 197 100V96"/>
+        <path class="branch-trace u-finish" pathLength="1" stroke="#8cf4d1" d="M197 96V80"/>
+      </g>
+      <!-- g: another paired fork, with the topic branch continuing below it. -->
+      <g class="letter-g">
+        <path class="branch-trace" pathLength="1" stroke="#8cf4d1" d="M214 96C214 71 254 71 254 96"/>
+        <path class="branch-trace" pathLength="1" stroke="#92bcff" d="M214 96C214 119 254 119 254 96 M254 96V119Q254 133 241 133H234"/>
+      </g>
+    </g>
+    <g fill="#101b25" stroke-width="2.5">
+      <g stroke="#a4e9d7">
+        <circle cx="32" cy="96" r="3.6"/><circle cx="84" cy="96" r="3.6"/>
+        <circle cx="102" cy="96" r="3.6"/><circle cx="142" cy="96" r="3.6"/>
+        <circle cx="160" cy="96" r="3.6"/><circle cx="197" cy="96" r="3.6"/>
+        <circle cx="214" cy="96" r="3.6"/><circle cx="254" cy="96" r="3.6"/>
+      </g>
+      <!-- Branch-local commits are smaller than the fork and merge nodes on main. -->
+      <g stroke="#8cf4d1">
+        <circle cx="52" cy="63" r="3"/><circle cx="122" cy="77.25" r="3"/>
+        <circle cx="160" cy="80" r="3"/><circle cx="197" cy="80" r="3"/>
+        <circle cx="234" cy="77.25" r="3"/>
+      </g>
+      <g stroke="#92bcff">
+        <circle cx="52" cy="120" r="3"/><circle cx="122" cy="114.75" r="3"/>
+        <circle cx="178.5" cy="115.75" r="3"/><circle cx="234" cy="113.25" r="3"/>
+      </g>
+      <circle cx="234" cy="133" r="3.6" stroke="#92bcff"/>
+    </g>
+    <rect x="276" y="86" width="73" height="20" rx="4" fill="#173b33"/>
+    <text x="282" y="100" fill="#a8f8de" font-size="10">HEAD → main</text>
+    <text x="185" y="140" fill="#aacaff" font-size="10">topic ↗</text>
+  </svg>
+</div>
