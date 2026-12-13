@@ -6,6 +6,7 @@
   <title>Selected projects · Douglas Maitelli</title>
   <link rel="stylesheet" href="assets/portfolio.css">
   <script src="assets/tour.js" defer></script>
+  <script src="assets/stars.js" defer></script>
 </head>
 <body>
   <nav aria-label="Profile links">
@@ -38,7 +39,7 @@
                  width="{{ project.imageSize.width }}" height="{{ project.imageSize.height }}"
                  {% if loop.index > 2 %}loading="lazy"{% endif %}>
           </a>
-          <small>{{ '0' if loop.index < 10 }}{{ loop.index }} / {{ project.category }}</small>
+          <small>{{ '0' if loop.index < 10 }}{{ loop.index }} / {{ project.category }} {% include 'stars.njk' %}</small>
           <h3><a href="{{ project.url }}">{{ project.name }}</a></h3>
           <p>{{ project.description }}</p>
         </article>
@@ -49,7 +50,7 @@
       <h2 id="also">Also built</h2>
       <ul>
         {% for project in projects.alsoBuilt %}
-        <li><a href="{{ project.url }}">{{ project.name }}</a> — {{ project.description }}{% if project.link %} <a href="{{ project.link.url }}">{{ project.link.text }}</a>.{% endif %}</li>
+        <li><a href="{{ project.url }}">{{ project.name }}</a> {% include 'stars.njk' %} — {{ project.description }}{% if project.link %} <a href="{{ project.link.url }}">{{ project.link.text }}</a>.{% endif %}</li>
         {% endfor %}
       </ul>
     </section>

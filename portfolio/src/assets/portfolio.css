@@ -164,6 +164,9 @@ article {
 #lum {
   --accent: #c9aaff;
 }
+[data-repo] {
+  white-space: nowrap;
+}
 article small {
   grid-area: tag;
   align-self: end;

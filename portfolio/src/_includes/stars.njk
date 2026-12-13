@@ -1,0 +1,4 @@
+{% set repoUrl = project.repoUrl or project.url -%}
+{% if repoUrl.startsWith('https://github.com/') -%}
+<span data-repo="{{ repoUrl | replace('https://github.com/', '') }}" hidden></span>
+{%- endif %}
