@@ -39,14 +39,19 @@
   ],
   "alsoBuilt": [
     {
-      "name": "PVE State",
-      "url": "https://github.com/dougmaitelli/PVEState",
-      "description": "Preview and apply changes to the Proxmox VE settings you choose to manage."
-    },
-    {
       "name": "OpScope",
       "url": "https://github.com/dougmaitelli/OpScope",
       "description": "See failing workflows, pull requests, and open issues across repositories in one dashboard."
+    },
+    {
+      "name": "ghsync",
+      "url": "https://github.com/dougmaitelli/ghsync",
+      "description": "Save GitHub repository settings as YAML, review differences, and apply changes across repositories."
+    },
+    {
+      "name": "PVE State",
+      "url": "https://github.com/dougmaitelli/PVEState",
+      "description": "Preview and apply changes to the Proxmox VE settings you choose to manage."
     },
     {
       "name": "cs",
