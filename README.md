@@ -17,7 +17,7 @@ From the repository root, run `yarn install --frozen-lockfile`, then `yarn dev:p
 
 ## Stack
 
-- **[JSON Resume](https://jsonresume.org/)** — open standard for resume data (`resume.json`)
-- **[resumed](https://github.com/rbardini/resumed)** — renders the resume to HTML
-- **[jsonresume-theme-neon](https://github.com/dougmaitelli/jsonresume-theme-neon)** — custom visual theme
-- **GitHub Actions** — builds and deploys on every push to `master`
+- **[JSON Resume](https://jsonresume.org/):** open standard for resume data (`resume.json`)
+- **[resumed](https://github.com/rbardini/resumed):** renders the resume to HTML
+- **[jsonresume-theme-neon](https://github.com/dougmaitelli/jsonresume-theme-neon):** custom visual theme
+- **GitHub Actions:** builds and deploys on every push to `master`

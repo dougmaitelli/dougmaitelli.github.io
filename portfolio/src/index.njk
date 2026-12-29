@@ -50,7 +50,7 @@
       <h2 id="also">Also built</h2>
       <ul>
         {% for project in projects.alsoBuilt %}
-        <li><a href="{{ project.url }}">{{ project.name }}</a> {% include 'stars.njk' %} — {{ project.description }}{% if project.link %} <a href="{{ project.link.url }}">{{ project.link.text }}</a>.{% endif %}</li>
+        <li><a href="{{ project.url }}">{{ project.name }}</a> {% include 'stars.njk' %} · {{ project.description }}{% if project.link %} <a href="{{ project.link.url }}">{{ project.link.text }}</a>.{% endif %}</li>
         {% endfor %}
       </ul>
     </section>

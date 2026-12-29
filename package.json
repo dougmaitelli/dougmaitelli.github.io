@@ -18,7 +18,7 @@
   },
   "type": "module",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "jsonresume-theme-neon": "^1.2.0",
     "mkdirp": "^3.0.1",
     "onchange": "^7.1.0",
